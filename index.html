@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>सुबोध - Creative Developer</title>
+    <meta
+      name="description"
+      content="Creative web developer portfolio showcasing modern digital experiences." />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=DM+Mono:wght@400;500&family=Yatra+One&display=swap"
+      rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+    <script type="text/javascript">
+      !(function () {
+        var u = window.UnicornStudio;
+        if (u && u.init) {
+          if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", function () {
+              u.init();
+            });
+          } else {
+            u.init();
+          }
+        } else {
+          window.UnicornStudio = { isInitialized: !1 };
+          var i = document.createElement("script");
+          ((i.src =
+            "https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v2.1.9/dist/unicornStudio.umd.js"),
+            (i.onload = function () {
+              if (document.readyState === "loading") {
+                document.addEventListener("DOMContentLoaded", function () {
+                  UnicornStudio.init();
+                });
+              } else {
+                UnicornStudio.init();
+              }
+            }),
+            (document.head || document.body).appendChild(i));
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div class="loader">
+      <span class="loader-text">LOADING...</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="navbar-inner">
+        <div class="logo">
+          <span class="bracket">||</span> <span class="name">सुबोध</span>
+          <span class="bracket">||</span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#projects">PROJECTS</a></li>
+          <li><a href="#about">ABOUT ME</a></li>
+          <li><a href="#services">SERVICES</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+        </ul>
+        <div class="menu-toggle">
+          <span class="menu-icon">||||</span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div
+        style="width: full; height: full"
+        data-us-project="i0p8U6hnGXz0pez7QENz"></div>
+      <div class="hero-intro-parentheses">
+        <div class="parentheses-container">
+          <span class="parenthesis left">(</span>
+          <div class="intro-content">
+            <span class="hello-text">HELLO!</span>
+            <p class="intro-para">
+              I'm Subodh Raturi, a web developer and engineer. Welcome to my portfolio!
+            </p>
+          </div>
+          <span class="parenthesis right">)</span>
+        </div>
+      </div>
+
+      <div class="hero-main">
+        <div class="creative-text-wrapper">
+          <span class="creative-word">Creative</span>
+        </div>
+        <div class="hero-image-container">
+          <div class="hero-image">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=600&fit=crop"
+              alt="Coding Setup" />
+          </div>
+        </div>
+        <div class="dev-text-wrapper">
+          <span class="dev-word">dev</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="about-header">
+          <h2 class="about-title">About Me</h2>
+          <p class="about-subtitle">Get to know the person behind the code</p>
+        </div>
+
+        <div class="about-content">
+          <div class="about-text">
+            <p class="about-intro">
+              Hi, I'm <span class="highlight">Subodh Raturi</span> – a passionate
+              creative developer who transforms ideas into exceptional digital
+              experiences. With over six years of experience in web development
+              and engineering, I specialize in building modern, performant
+              websites and applications that not only look great but deliver
+              real results.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="resume-section">
+          <h3 class="resume-title">Want to know more?</h3>
+          <p class="resume-description">
+            Download my resume to see my full experience, skills, and
+            achievements.
+          </p>
+          <a href="resume.pdf" download class="resume-btn">
+            <span class="btn-text">Download Resume</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M8 10L12 6H9V2H7V6H4L8 10Z" fill="currentColor" />
+              <path d="M14 12H2V14H14V12Z" fill="currentColor" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section" id="projects">
+      <!-- Fixed Progress Indicator -->
+      <div class="project-progress-fixed">
+        <svg width="120" height="120" viewBox="0 0 120 120">
+          <circle class="circle-bg" cx="60" cy="60" r="54"></circle>
+          <circle
+            class="circle-progress"
+            cx="60"
+            cy="60"
+            r="54"
+            stroke-dasharray="339.292"
+            stroke-dashoffset="339.292"></circle>
+        </svg>
+        <div class="progress-text">
+          <span class="label">PROJECT</span>
+          <div class="counter">
+            <span class="current" id="projectCurrent">01</span>
+            <span class="divider">|</span>
+            <span class="total">04</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="projects-container">
+        <div class="project-card" data-index="0" data-theme="#012672">
+          <div
+            class="project-bg"
+            style="
+              background-image: url(&quot;https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1920&h=1080&fit=crop&quot;);
+            "></div>
+          <div class="project-overlay"></div>
+          <div class="project-content">
+            <div class="project-info">
+              <span class="project-type">ECOMMERCE WEBSITE</span>
+              <div class="project-divider"></div>
+              <div class="project-tags">
+                <span>React.jsS</span>
+                <span>•</span>
+                <span>React.jsS</span>
+                <span>•</span>
+                <span></span>
+                <span>•</span>
+                <span>MongoDB</span>
+              </div>
+              <h2 class="project-title">StraticrestEdge</h2>
+              <p class="project-desc">
+                A e-commerce website for man and women's fashion, featuring product
+                listings, cart functionality, and user authentication. Built
+                using React.js, Tailwind CSS, MongoDB and Node.js.
+              </p>
+              <a href="https://straticrestedge.in/" class="project-link">
+                <span class="bracket">(</span>
+                <span >VISIT SITE</span>
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path
+                    d="M1 11L11 1M11 1H3M11 1V9"
+                    stroke="currentColor"
+                    stroke-width="1.5" />
+                </svg>
+                <span class="bracket">)</span>
+              </a>
+            </div>
+            <div class="project-image-wrapper">
+              <div class="project-image">
+                <img
+                  src="./images/ecommerse.png"
+                  alt="ecommerse Project" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-index="1" data-theme="#232a8f">
+          <div
+            class="project-bg"
+            style="
+              background-image: url(&quot;https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1920&h=1080&fit=crop&quot;);
+            "></div>
+          <div class="project-overlay"></div>
+          <div class="project-content">
+            <div class="project-info">
+              <span class="project-type"> Landing Page -Beelinix</span>
+              <div class="project-divider"></div>
+              <div class="project-tags">
+                <span>ReactJs</span>
+                <span>•</span>
+                <span>Tailwind CSS</span>
+                <span>•</span>
+                <span>Redux Toolkit</span>
+              </div>
+              <h2 class="project-title">Beelinix</h2>
+              <p class="project-desc">
+                A payment gateway website for an client, including
+                design and functionality.
+              </p>
+              <a href="https://beelinix.vercel.app/" class="project-link">
+                <span class="bracket">(</span>
+                <span>VISIT SITE</span>
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path
+                    d="M1 11L11 1M11 1H3M11 1V9"
+                    stroke="currentColor"
+                    stroke-width="1.5" />
+                </svg>
+                <span class="bracket">)</span>
+              </a>
+            </div>
+            <div class="project-image-wrapper">
+              <div class="project-image">
+                <img
+                  src="./images/beelinx.png" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-index="2" data-theme="#a10f61">
+          <div
+            class="project-bg"
+            style="
+              background-image: url(&quot;https://images.unsplash.com/photo-1554048612-b6a482bc67e5?w=1920&h=1080&fit=crop&quot;);
+            "></div>
+          <div class="project-overlay"></div>
+          <div class="project-content">
+            <div class="project-info">
+              <span class="project-type">Kriti Design Studio</span>
+              <div class="project-divider"></div>
+              <div class="project-tags">
+                <span>html</span>
+                <span>•</span>
+                <span>css</span>
+                <span>•</span>
+                <span>Javascript</span>
+              </div>
+              <h2 style="font-size: 60px;"  class="project-title ">Kriti Design Studio</h2>
+              <p class="project-desc">
+                A landing page for an woman Boutique lan to shocase there work, and get in touch with the clients.
+              </p>
+              <a href="https://kritidesignstudio.qzz.io/" class="project-link">
+                <span class="bracket">(</span>
+                <span>VISIT SITE</span>
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path
+                    d="M1 11L11 1M11 1H3M11 1V9"
+                    stroke="currentColor"
+                    stroke-width="1.5" />
+                </svg>
+                <span class="bracket">)</span>
+              </a>
+            </div>
+            <div class="project-image-wrapper">
+              <div class="project-image">
+                <img
+                  src="./images/kritidesignstudio.png"
+                  alt="Kriti Design Studio Project" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- <div class="project-card" data-index="3" data-theme="#b11f00">
+          <div
+            class="project-bg"
+            style="
+              background-image: url(&quot;https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1920&h=1080&fit=crop&quot;);
+            "></div>
+          <div class="project-overlay"></div>
+          <div class="project-content">
+            <div class="project-info">
+              <span class="project-type">ECOMMERCE WEBSITE</span>
+              <div class="project-divider"></div>
+              <div class="project-tags">
+                <span>SHOPIFY</span>
+                <span>•</span>
+                <span>LIQUID</span>
+                <span>•</span>
+                <span>GSAP</span>
+              </div>
+              <h2 class="project-title">Katalog</h2>
+              <p class="project-desc">
+                An e-commerce website for furniture, lighting, and hardware,
+                currently in development. Being built as a custom Shopify theme
+                using Liquid.
+              </p>
+              <a href="#" class="project-link">
+                <span class="bracket">(</span>
+                <span>VISIT SITE</span>
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path
+                    d="M1 11L11 1M11 1H3M11 1V9"
+                    stroke="currentColor"
+                    stroke-width="1.5" />
+                </svg>
+                <span class="bracket">)</span>
+              </a>
+            </div>
+            <div class="project-image-wrapper">
+              <div class="project-image">
+                <img
+                  src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1200&h=800&fit=crop"
+                  alt="Katalog Project" />
+              </div>
+            </div>
+          </div>
+        </div> -->
+      </div>
+    </section>
+
+    <!-- Tech Stack Section - Redesigned -->
+    <section class="tech-stack-section" id="services">
+      <div class="tech-header">
+        <h2 class="tech-title">Services & Capabilities</h2>
+        <p class="tech-subtitle">Transforming ideas into digital reality</p>
+      </div>
+
+      <div class="tech-container">
+        <!-- Category Tabs -->
+        <div class="tech-tabs">
+          <button class="tech-tab active" data-tab="capabilities">
+            <span class="tab-number">01</span>
+            <span class="tab-name">Core Capabilities</span>
+          </button>
+          <button class="tech-tab" data-tab="tech">
+            <span class="tab-number">02</span>
+            <span class="tab-name">Tech Stack</span>
+          </button>
+          <button class="tech-tab" data-tab="services">
+            <span class="tab-number">03</span>
+            <span class="tab-name">Services</span>
+          </button>
+        </div>
+
+        <!-- Skills Display Area -->
+        <div class="skills-display">
+          <!-- Core Capabilities -->
+          <div class="skills-panel active" data-panel="capabilities">
+            <div class="skills-grid">
+              <div class="skill-card" data-color="#FDA872">
+                <div class="skill-icon">⚡</div>
+                <h3>Creative Frontend</h3>
+                <p>
+                  Building visually stunning interfaces with modern animations
+                  and interactions
+                </p>
+                <div class="skill-tags">
+                  <span>GSAP</span>
+                  <span>Framer</span>
+                  <span>Three.js</span>
+                </div>
+              </div>
+              <div class="skill-card" data-color="#8B9FF8">
+                <div class="skill-icon">🚀</div>
+                <h3>Performance</h3>
+                <p>Optimizing for speed, SEO, and Core Web Vitals</p>
+                <div class="skill-tags">
+                  <span>Lazy Loading</span>
+                  <span>CDN</span>
+                  <span>Caching</span>
+                </div>
+              </div>
+              <div class="skill-card" data-color="#50A18A">
+                <div class="skill-icon">🎨</div>
+                <h3>Motion & Interaction</h3>
+                <p>
+                  Creating engaging micro-interactions and smooth transitions
+                </p>
+                <div class="skill-tags">
+                  <span>Scroll Triggers</span>
+                  <span>Page Transitions</span>
+                  <span>Hover Effects</span>
+                </div>
+              </div>
+              <div class="skill-card" data-color="#FC9ECD">
+                <div class="skill-icon">🧠</div>
+                <h3>AI Integration</h3>
+                <p>Leveraging AI tools for smarter development workflows</p>
+                <div class="skill-tags">
+                  <span>ChatGPT API</span>
+                  <span>AI Assistants</span>
+                  <span>Automation</span>
+                </div>
+              </div>
+              <div class="skill-card" data-color="#B9B9B9">
+                <div class="skill-icon">🔧</div>
+                <h3>Full-Stack</h3>
+                <p>End-to-end development from database to deployment</p>
+                <div class="skill-tags">
+                  <span>REST APIs</span>
+                  <span>GraphQL</span>
+                  <span>Serverless</span>
+                </div>
+              </div>
+              <div class="skill-card" data-color="#FDA872">
+                <div class="skill-icon">🛒</div>
+                <h3>eCommerce</h3>
+                <p>Building high-converting online stores</p>
+                <div class="skill-tags">
+                  <span>Shopify</span>
+                  <span>Stripe</span>
+                  <span>Payment Gateways</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tech Stack -->
+          <div class="skills-panel" data-panel="tech">
+            <div class="tech-categories">
+              <div class="tech-category">
+                <h4 class="category-title">Frontend</h4>
+                <div class="tech-items">
+                  <div class="tech-item expert">
+                    <span class="tech-name">Next.js</span>
+                    <div class="tech-bar">
+                      <div class="tech-fill" style="width: 95%"></div>
+                    </div>
+                  </div>
+                  <div class="tech-item expert">
+                    <span class="tech-name">React</span>
+                    <div class="tech-bar">
+                      <div class="tech-fill" style="width: 95%"></div>
+                    </div>
+                  </div>
+                  <div class="tech-item advanced">
+                    <span class="tech-name">TypeScript</span>
+                    <div class="tech-bar">
+                      <div class="tech-fill" style="width: 85%"></div>
+                    </div>
+                  </div>
+                  <div class="tech-item advanced">
+                    <span class="tech-name">GSAP</span>
+                    <div class="tech-bar">
+                      <div class="tech-fill" style="width: 90%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="tech-category">
+                <h4 class="category-title">Backend & CMS</h4>
+                <div class="tech-items">
+                  <div class="tech-item advanced">
+                    <span class="tech-name">Node.js</span>
+                    <div class="tech-bar">
+                      <div class="tech-fill" style="width: 80%"></div>
+                    </div>
+                  </div>
+                  <div class="tech-item intermediate">
+                    <span class="tech-name">Supabase</span>
+                    <div class="tech-bar">
+                      <div class="tech-fill" style="width: 75%"></div>
+                    </div>
+                  </div>
+                  <div class="tech-item advanced">
+                    <span class="tech-name">Sanity CMS</span>
+                    <div class="tech-bar">
+                      <div class="tech-fill" style="width: 85%"></div>
+                    </div>
+                  </div>
+                  <div class="tech-item expert">
+                    <span class="tech-name">Shopify</span>
+                    <div class="tech-bar">
+                      <div class="tech-fill" style="width: 90%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="tech-category">
+                <h4 class="category-title">Tools & Platforms</h4>
+                <div class="tech-items">
+                  <div class="tech-item intermediate">
+                    <span class="tech-name">Webflow</span>
+                    <div class="tech-bar">
+                      <div class="tech-fill" style="width: 70%"></div>
+                    </div>
+                  </div>
+                  <div class="tech-item intermediate">
+                    <span class="tech-name">Framer</span>
+                    <div class="tech-bar">
+                      <div class="tech-fill" style="width: 65%"></div>
+                    </div>
+                  </div>
+                  <div class="tech-item advanced">
+                    <span class="tech-name">Figma</span>
+                    <div class="tech-bar">
+                      <div class="tech-fill" style="width: 85%"></div>
+                    </div>
+                  </div>
+                  <div class="tech-item expert">
+                    <span class="tech-name">Git</span>
+                    <div class="tech-bar">
+                      <div class="tech-fill" style="width: 90%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Services -->
+          <div class="skills-panel" data-panel="services">
+            <div class="services-list">
+              <div class="service-item">
+                <div class="service-number">01</div>
+                <div class="service-content">
+                  <h3>Portfolio Websites</h3>
+                  <p>
+                    Stunning personal and agency portfolios that make lasting
+                    impressions
+                  </p>
+                </div>
+                <div class="service-arrow">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M7 17L17 7M17 7H7M17 7V17"
+                      stroke="currentColor"
+                      stroke-width="2" />
+                  </svg>
+                </div>
+              </div>
+              <div class="service-item">
+                <div class="service-number">02</div>
+                <div class="service-content">
+                  <h3>eCommerce Solutions</h3>
+                  <p>
+                    High-converting online stores with seamless checkout
+                    experiences
+                  </p>
+                </div>
+                <div class="service-arrow">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M7 17L17 7M17 7H7M17 7V17"
+                      stroke="currentColor"
+                      stroke-width="2" />
+                  </svg>
+                </div>
+              </div>
+              <div class="service-item">
+                <div class="service-number">03</div>
+                <div class="service-content">
+                  <h3>Web Applications</h3>
+                  <p>
+                    Complex SaaS platforms and custom web apps with modern
+                    architecture
+                  </p>
+                </div>
+                <div class="service-arrow">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M7 17L17 7M17 7H7M17 7V17"
+                      stroke="currentColor"
+                      stroke-width="2" />
+                  </svg>
+                </div>
+              </div>
+              <div class="service-item">
+                <div class="service-number">04</div>
+                <div class="service-content">
+                  <h3>Landing Pages</h3>
+                  <p>
+                    Conversion-focused pages for campaigns and product launches
+                  </p>
+                </div>
+                <div class="service-arrow">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M7 17L17 7M17 7H7M17 7V17"
+                      stroke="currentColor"
+                      stroke-width="2" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating Particles -->
+      <div class="tech-particles">
+        <div class="particle" style="--x: 10%; --y: 20%; --delay: 0s"></div>
+        <div class="particle" style="--x: 80%; --y: 30%; --delay: 2s"></div>
+        <div class="particle" style="--x: 20%; --y: 70%; --delay: 4s"></div>
+        <div class="particle" style="--x: 90%; --y: 80%; --delay: 1s"></div>
+        <div class="particle" style="--x: 50%; --y: 10%; --delay: 3s"></div>
+      </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+      <div class="container">
+        <p class="footer-intro">
+          Let's build and ship something remarkable. Open to agency
+          collaborations, freelance work, and fully remote full-time
+          opportunities.
+        </p>
+        <a href="mailto:subodhraturi23@gmail.com" class="footer-cta">
+          <span class="bracket">(</span>
+          <span>LET'S WORK TOGETHER</span>
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+            <path
+              d="M1 11L11 1M11 1H3M11 1V9"
+              stroke="currentColor"
+              stroke-width="1.5" />
+          </svg>
+          <span class="bracket">)</span>
+        </a>
+
+        <div class="footer-line"></div>
+
+        <div class="footer-links">
+          <div class="footer-col">
+            <a href="mailto:hello@yourname.com" class="footer-link"
+              >SUBODHRATURI23@GMAIL.COM</a
+            >
+            <a href="https://www.instagram.com/subodh_raturi_/" class="footer-link" target="_blank">INSTAGRAM</a>
+            <a href="https://www.linkedin.com/in/subodh-raturi/" class="footer-link" target="_blank">LINKEDIN</a>
+          </div>
+          <div class="footer-col">
+            <span class="footer-link time"
+              >IST - <span id="clock">00:00:00</span></span
+            >
+            <span class="footer-link back-to-top">BACK TO TOP</span>
+            <span class="footer-link show-grid">SHOW GRID ⚔️</span>
+          </div>
+          <div class="footer-col">
+            <span class="footer-link"
+              >DESIGNED BY
+              <a href="#" target="_blank" class="designer-link"
+                >Subodh Raturi</a
+              ></span
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-marquee">
+        <div class="marquee-content">
+          <span class="marquee-text">|| सुबोध ||</span>
+          <span class="marquee-text">|| सुबोध ||</span>
+          <span class="marquee-text">|| सुबोध ||</span>
+          <span class="marquee-text">|| सुबोध ||</span>
+          <span class="marquee-text">|| सुबोध ||</span>
+          <span class="marquee-text">|| सुबोध ||</span>
+        </div>
+      </div>
+    </footer>
+
+   
+    <script src="script.js"></script>
+  </body>
+</html>
